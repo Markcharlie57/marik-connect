@@ -1,0 +1,13 @@
+{
+  "name": "marik-connect",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev:web": "pnpm --dir apps/web dev",
+    "build:web": "pnpm --dir apps/web build",
+    "typecheck:web": "pnpm --dir apps/web typecheck",
+    "dev:mobile": "pnpm --dir apps/mobile start",
+    "install:mobile": "pnpm --dir apps/mobile install"
+  }
+}
